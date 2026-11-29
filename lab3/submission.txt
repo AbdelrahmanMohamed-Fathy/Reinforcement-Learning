@@ -1,0 +1,16 @@
+CMPS458 Reinforcement Learning - Fall 2026
+Assignment 3: DQN / DDQN (experiment tracking with MLflow; WandB was unavailable)
+
+Team
+  1. Abdelrahman Sakr        - ID: <STUDENT_ID>
+  2. <TEAM MEMBER NAME>      - ID: <STUDENT_ID>
+  3. <TEAM MEMBER NAME>      - ID: <STUDENT_ID>
+
+GitHub repository: <https://github.com/<USER>/Reinforcement-Learning-Labs>
+Assignment folder:  lab3_submission/  (full working folder with all raw runs: lab3/)
+  - Code ............ lab3_submission/dqn_lab/ (DQN/DDQN, replay, env runner, training, evaluation, MLflow, Optuna)
+  - Report .......... lab3_submission/REPORT.md
+  - Videos .......... lab3_submission/videos/
+  - Charts .......... lab3_submission/figures/ (also stored as MLflow artifacts)
+  - Checkpoints ..... lab3_submission/checkpoints/
+  - How to run ...... lab3_submission/README.md

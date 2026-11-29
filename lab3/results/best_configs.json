@@ -1,0 +1,228 @@
+{
+ "best_configs": {
+  "CartPole-v1": {
+   "dqn": {
+    "gamma": 0.99,
+    "eps_decay": 5000,
+    "lr": 0.0005,
+    "memory_size": 50000,
+    "batch_size": 128
+   },
+   "ddqn": {
+    "gamma": 0.99,
+    "eps_decay": 5000,
+    "lr": 0.0005,
+    "memory_size": 50000,
+    "batch_size": 128
+   }
+  },
+  "Acrobot-v1": {
+   "dqn": {
+    "gamma": 0.99,
+    "eps_decay": 5000,
+    "lr": 0.0005,
+    "memory_size": 50000,
+    "batch_size": 128
+   },
+   "ddqn": {
+    "gamma": 0.98,
+    "eps_decay": 3619.704292134761,
+    "lr": 0.0010471051585873568,
+    "memory_size": 50000,
+    "batch_size": 256
+   }
+  },
+  "MountainCar-v0": {
+   "dqn": {
+    "gamma": 0.98,
+    "eps_decay": 31886.302284502257,
+    "lr": 0.0010248935865023135,
+    "memory_size": 50000,
+    "batch_size": 256
+   },
+   "ddqn": {
+    "gamma": 0.98,
+    "eps_decay": 10673.549203610904,
+    "lr": 0.001251280636913535,
+    "memory_size": 50000,
+    "batch_size": 256
+   }
+  }
+ },
+ "source": {
+  "CartPole-v1": {
+   "dqn": {
+    "candidate": "base",
+    "mean_objective": 500.0,
+    "std_objective": 0.0,
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "all_candidates": {
+     "base": {
+      "mean": 500.0,
+      "std": 0.0
+     },
+     "trial001": {
+      "mean": 500.0,
+      "std": 0.0
+     },
+     "trial003": {
+      "mean": 500.0,
+      "std": 0.0
+     },
+     "trial006": {
+      "mean": 500.0,
+      "std": 0.0
+     }
+    }
+   },
+   "ddqn": {
+    "candidate": "base",
+    "mean_objective": 500.0,
+    "std_objective": 0.0,
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "all_candidates": {
+     "base": {
+      "mean": 500.0,
+      "std": 0.0
+     },
+     "trial003": {
+      "mean": 483.8,
+      "std": 22.910259710444148
+     },
+     "trial006": {
+      "mean": 424.9666666666667,
+      "std": 106.11315763006125
+     },
+     "trial010": {
+      "mean": 491.8666666666666,
+      "std": 11.502270307301162
+     }
+    }
+   }
+  },
+  "Acrobot-v1": {
+   "dqn": {
+    "candidate": "base",
+    "mean_objective": -78.56666666666666,
+    "std_objective": 1.840440768463416,
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "all_candidates": {
+     "base": {
+      "mean": -78.56666666666666,
+      "std": 1.840440768463416
+     },
+     "trial019": {
+      "mean": -79.49999999999999,
+      "std": 4.49573872313179
+     },
+     "trial015": {
+      "mean": -83.14999999999999,
+      "std": 3.3506218328344124
+     },
+     "trial006": {
+      "mean": -89.73333333333333,
+      "std": 3.4198765409814986
+     }
+    }
+   },
+   "ddqn": {
+    "candidate": "trial011",
+    "mean_objective": -80.10000000000001,
+    "std_objective": 4.829251149678041,
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "all_candidates": {
+     "base": {
+      "mean": -82.41666666666667,
+      "std": 1.0426994879744749
+     },
+     "trial011": {
+      "mean": -80.10000000000001,
+      "std": 4.829251149678041
+     },
+     "trial012": {
+      "mean": -88.75,
+      "std": 10.770639102052705
+     },
+     "trial021": {
+      "mean": -88.08333333333333,
+      "std": 5.808375179189294
+     }
+    }
+   }
+  },
+  "MountainCar-v0": {
+   "dqn": {
+    "candidate": "trial016",
+    "mean_objective": -105.33333333333333,
+    "std_objective": 4.586998534505495,
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "all_candidates": {
+     "base": {
+      "mean": -134.2,
+      "std": 42.91977011432687
+     },
+     "trial022": {
+      "mean": -152.46666666666667,
+      "std": 34.95354854024918
+     },
+     "trial016": {
+      "mean": -105.33333333333333,
+      "std": 4.586998534505495
+     },
+     "trial013": {
+      "mean": -144.75,
+      "std": 39.60132573538416
+     }
+    }
+   },
+   "ddqn": {
+    "candidate": "trial001",
+    "mean_objective": -102.51666666666667,
+    "std_objective": 2.68834934899135,
+    "seeds": [
+     1,
+     2,
+     3
+    ],
+    "all_candidates": {
+     "base": {
+      "mean": -135.73333333333332,
+      "std": 44.015079486719344
+     },
+     "trial017": {
+      "mean": -118.60000000000001,
+      "std": 12.535017617325737
+     },
+     "trial021": {
+      "mean": -142.41666666666666,
+      "std": 41.77248562816864
+     },
+     "trial001": {
+      "mean": -102.51666666666667,
+      "std": 2.68834934899135
+     }
+    }
+   }
+  }
+ }
+}
