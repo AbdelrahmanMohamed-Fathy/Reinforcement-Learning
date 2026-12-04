@@ -7,3 +7,5 @@ venv/
 .vscode/
 # Keep the final submission videos, ignore scratch ones
 videos/scratch/
+*.db
+mlartifacts/
