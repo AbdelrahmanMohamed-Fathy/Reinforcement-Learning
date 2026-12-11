@@ -86,13 +86,25 @@ ENV_DEFAULTS: dict[str, dict[str, Any]] = {
     "Acrobot-v1": dict(
         total_steps=60_000, gamma=0.99, eps_decay=5_000, lr=5e-4, memory_size=50_000, batch_size=128,
     ),
-    # MountainCar budget raised from 120k to 200k after the pilot (pilot_base_config.py): failing
-    # runs never reached the flag during training, and some runs first reach it after 120k steps.
+    # MountainCar uses the same 60k budget as the other environments. (The pilot,
+    # pilot_base_config.py, found that some runs only first reach the flag after 120k steps.)
     "MountainCar-v0": dict(
-        total_steps=200_000, gamma=0.99, eps_decay=15_000, lr=1e-3, memory_size=50_000, batch_size=128,
+        total_steps=60_000, gamma=0.99, eps_decay=15_000, lr=1e-3, memory_size=50_000, batch_size=128,
         eps_end=0.07,
     ),
 }
+
+
+# "Standard" training conditions: the same base configuration used for CartPole-v1 and Acrobot-v1
+# (PyTorch DQN tutorial defaults), with none of the MountainCar-specific changes (no slower
+# epsilon decay, no eps_end 0.07, no lr 1e-3, no tuned hyper-parameters).
+STANDARD_SETTINGS: dict[str, Any] = dict(
+    total_steps=60_000, gamma=0.99, eps_decay=5_000, eps_end=0.05, lr=5e-4, memory_size=50_000, batch_size=128,
+)
+
+# (env, algo) pairs that the final stage trains under STANDARD_SETTINGS instead of the tuned
+# configuration. Testing, seed selection, checkpoint and video are the same as for every other run.
+STANDARD_RUNS: set[tuple[str, str]] = {("MountainCar-v0", "dqn")}
 
 
 def base_config(env_id: str, algo: str, seed: int = 0, device: str = "cpu", **overrides: Any) -> TrainConfig:
