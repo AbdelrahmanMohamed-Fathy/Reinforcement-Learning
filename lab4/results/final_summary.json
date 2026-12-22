@@ -1,0 +1,254 @@
+{
+ "CartPole-v1": {
+  "a2c": {
+   "gamma": 0.99,
+   "lr": 1e-05,
+   "total_steps": 1000000,
+   "train_seconds_mean": 176.66613466666635,
+   "steps_to_solve": [
+    475008,
+    null,
+    625024
+   ],
+   "test_mean_per_seed": [
+    497.68,
+    433.18,
+    498.57
+   ],
+   "pooled_return_mean": 476.4766666666667,
+   "pooled_return_std": 69.19486581788821,
+   "pooled_duration_mean": 476.4766666666667,
+   "pooled_duration_std": 69.19486581788821,
+   "solved_fraction": 0.8833333333333333,
+   "selected_seed": 100,
+   "selected_test_mean": 497.68,
+   "selected_test_std": 16.615583047248144,
+   "test_seconds_per_episode": 0.08371099333332192
+  },
+  "ppo": {
+   "gamma": 0.7,
+   "lr": 1e-05,
+   "total_steps": 300000,
+   "train_seconds_mean": 94.64895226666674,
+   "steps_to_solve": [
+    20480,
+    100352,
+    50176
+   ],
+   "test_mean_per_seed": [
+    499.3,
+    477.63,
+    498.31
+   ],
+   "pooled_return_mean": 491.74666666666667,
+   "pooled_return_std": 43.84338591953054,
+   "pooled_duration_mean": 491.74666666666667,
+   "pooled_duration_std": 43.84338591953054,
+   "solved_fraction": 0.9566666666666667,
+   "selected_seed": 100,
+   "selected_test_mean": 499.3,
+   "selected_test_std": 6.126173356998639,
+   "test_seconds_per_episode": 0.09099224466668905
+  },
+  "sac": {
+   "gamma": 0.5,
+   "lr": 1e-05,
+   "total_steps": 60000,
+   "train_seconds_mean": 286.55318976666666,
+   "steps_to_solve": [
+    40000,
+    40000,
+    null
+   ],
+   "test_mean_per_seed": [
+    500.0,
+    500.0,
+    313.18
+   ],
+   "pooled_return_mean": 437.7266666666667,
+   "pooled_return_std": 123.82295945780366,
+   "pooled_duration_mean": 437.7266666666667,
+   "pooled_duration_std": 123.82295945780366,
+   "solved_fraction": 0.7966666666666666,
+   "selected_seed": 100,
+   "selected_test_mean": 500.0,
+   "selected_test_std": 0.0,
+   "test_seconds_per_episode": 0.05879597233332788
+  },
+  "ddqn_assignment3": {
+   "pooled_return_mean": 500.0,
+   "pooled_return_std": 0.0,
+   "train_seconds_mean": 137.79553333333334,
+   "total_steps": 60000
+  }
+ },
+ "Acrobot-v1": {
+  "a2c": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "total_steps": 1000000,
+   "train_seconds_mean": 215.73650670000038,
+   "steps_to_solve": [
+    175040,
+    325056,
+    null
+   ],
+   "test_mean_per_seed": [
+    -77.14,
+    -82.7,
+    -500.0
+   ],
+   "pooled_return_mean": -219.94666666666666,
+   "pooled_return_std": 198.5107817950675,
+   "pooled_duration_mean": 220.61333333333334,
+   "pooled_duration_std": 198.04052738994835,
+   "solved_fraction": 0.6066666666666667,
+   "selected_seed": 100,
+   "selected_test_mean": -77.14,
+   "selected_test_std": 14.602753165071304,
+   "test_seconds_per_episode": 0.043826389333326006
+  },
+  "ppo": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "total_steps": 300000,
+   "train_seconds_mean": 96.16907513333292,
+   "steps_to_solve": [
+    110592,
+    50176,
+    120832
+   ],
+   "test_mean_per_seed": [
+    -88.11,
+    -84.96,
+    -89.93
+   ],
+   "pooled_return_mean": -87.66666666666667,
+   "pooled_return_std": 25.314203303459678,
+   "pooled_duration_mean": 88.66666666666667,
+   "pooled_duration_std": 25.314203303459678,
+   "solved_fraction": 0.86,
+   "selected_seed": 100,
+   "selected_test_mean": -88.11,
+   "selected_test_std": 30.242319686161643,
+   "test_seconds_per_episode": 0.021280326333356546
+  },
+  "sac": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "total_steps": 60000,
+   "train_seconds_mean": 284.9541811333338,
+   "steps_to_solve": [
+    40000,
+    30000,
+    40000
+   ],
+   "test_mean_per_seed": [
+    -86.99,
+    -89.98,
+    -85.79
+   ],
+   "pooled_return_mean": -87.58666666666667,
+   "pooled_return_std": 21.840234023980198,
+   "pooled_duration_mean": 88.58666666666667,
+   "pooled_duration_std": 21.840234023980198,
+   "solved_fraction": 0.8366666666666667,
+   "selected_seed": 100,
+   "selected_test_mean": -86.99,
+   "selected_test_std": 21.29765010511723,
+   "test_seconds_per_episode": 0.01567937433333403
+  },
+  "ddqn_assignment3": {
+   "pooled_return_mean": -78.94,
+   "pooled_return_std": 18.084885033272027,
+   "train_seconds_mean": 162.2732,
+   "total_steps": 60000
+  }
+ },
+ "MountainCar-v0": {
+  "a2c": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "total_steps": 1000000,
+   "train_seconds_mean": 172.40114593333328,
+   "steps_to_solve": [
+    600000,
+    500032,
+    825024
+   ],
+   "test_mean_per_seed": [
+    -101.4,
+    -104.62,
+    -104.29
+   ],
+   "pooled_return_mean": -103.43666666666667,
+   "pooled_return_std": 12.98098566707817,
+   "pooled_duration_mean": 103.43666666666667,
+   "pooled_duration_std": 12.98098566707817,
+   "solved_fraction": 0.72,
+   "selected_seed": 100,
+   "selected_test_mean": -101.4,
+   "selected_test_std": 9.698453484963466,
+   "test_seconds_per_episode": 0.018702579333327474,
+   "plain_pooled_return_mean": -200.0
+  },
+  "ppo": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "total_steps": 300000,
+   "train_seconds_mean": 80.75035603333315,
+   "steps_to_solve": [
+    171008,
+    60416,
+    190464
+   ],
+   "test_mean_per_seed": [
+    -110.05,
+    -106.42,
+    -110.11
+   ],
+   "pooled_return_mean": -108.86,
+   "pooled_return_std": 15.128353071853745,
+   "pooled_duration_mean": 108.86,
+   "pooled_duration_std": 15.128353071853745,
+   "solved_fraction": 0.23,
+   "selected_seed": 101,
+   "selected_test_mean": -106.42,
+   "selected_test_std": 12.87492135898313,
+   "test_seconds_per_episode": 0.020998589000003752,
+   "plain_pooled_return_mean": -103.90333333333334
+  },
+  "sac": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "total_steps": 60000,
+   "train_seconds_mean": 244.20459719999994,
+   "steps_to_solve": [
+    30000,
+    40000,
+    50000
+   ],
+   "test_mean_per_seed": [
+    -102.79,
+    -103.36,
+    -99.2
+   ],
+   "pooled_return_mean": -101.78333333333333,
+   "pooled_return_std": 9.286354984001466,
+   "pooled_duration_mean": 101.78333333333333,
+   "pooled_duration_std": 9.286354984001466,
+   "solved_fraction": 0.8333333333333334,
+   "selected_seed": 101,
+   "selected_test_mean": -103.36,
+   "selected_test_std": 10.080198410745693,
+   "test_seconds_per_episode": 0.01072914499999873,
+   "plain_pooled_return_mean": -106.48666666666666
+  },
+  "ddqn_assignment3": {
+   "pooled_return_mean": -145.23666666666668,
+   "pooled_return_std": 44.42357469732585,
+   "train_seconds_mean": 98.05453333333332,
+   "total_steps": 60000
+  }
+ }
+}

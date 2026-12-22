@@ -1,0 +1,323 @@
+{
+ "CartPole-v1": {
+  "a2c": {
+   "rank": 2,
+   "gamma": 0.99,
+   "lr": 1e-05,
+   "runs": [
+    "CartPole-v1_a2c_final_c2_s100",
+    "CartPole-v1_a2c_final_c2_s101",
+    "CartPole-v1_a2c_final_c2_s102"
+   ],
+   "selected_run": "CartPole-v1_a2c_final_c2_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": 383.5777777777778,
+     "names": [
+      "CartPole-v1_a2c_final_s100",
+      "CartPole-v1_a2c_final_s101",
+      "CartPole-v1_a2c_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.99,
+     "lr": 1e-05,
+     "objective": 470.14444444444445,
+     "names": [
+      "CartPole-v1_a2c_final_c2_s100",
+      "CartPole-v1_a2c_final_c2_s101",
+      "CartPole-v1_a2c_final_c2_s102"
+     ]
+    }
+   ]
+  },
+  "ppo": {
+   "rank": 2,
+   "gamma": 0.7,
+   "lr": 1e-05,
+   "runs": [
+    "CartPole-v1_ppo_final_c2_s100",
+    "CartPole-v1_ppo_final_c2_s101",
+    "CartPole-v1_ppo_final_c2_s102"
+   ],
+   "selected_run": "CartPole-v1_ppo_final_c2_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": 408.78888888888895,
+     "names": [
+      "CartPole-v1_ppo_final_s100",
+      "CartPole-v1_ppo_final_s101",
+      "CartPole-v1_ppo_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.7,
+     "lr": 1e-05,
+     "objective": 491.9666666666667,
+     "names": [
+      "CartPole-v1_ppo_final_c2_s100",
+      "CartPole-v1_ppo_final_c2_s101",
+      "CartPole-v1_ppo_final_c2_s102"
+     ]
+    }
+   ]
+  },
+  "sac": {
+   "rank": 1,
+   "gamma": 0.5,
+   "lr": 1e-05,
+   "runs": [
+    "CartPole-v1_sac_final_s100",
+    "CartPole-v1_sac_final_s101",
+    "CartPole-v1_sac_final_s102"
+   ],
+   "selected_run": "CartPole-v1_sac_final_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.5,
+     "lr": 1e-05,
+     "objective": 421.9555555555556,
+     "names": [
+      "CartPole-v1_sac_final_s100",
+      "CartPole-v1_sac_final_s101",
+      "CartPole-v1_sac_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": 332.06666666666666,
+     "names": [
+      "CartPole-v1_sac_final_c2_s100",
+      "CartPole-v1_sac_final_c2_s101",
+      "CartPole-v1_sac_final_c2_s102"
+     ]
+    }
+   ]
+  }
+ },
+ "Acrobot-v1": {
+  "a2c": {
+   "rank": 1,
+   "gamma": 0.99,
+   "lr": 0.001,
+   "runs": [
+    "Acrobot-v1_a2c_final_s100",
+    "Acrobot-v1_a2c_final_s101",
+    "Acrobot-v1_a2c_final_s102"
+   ],
+   "selected_run": "Acrobot-v1_a2c_final_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -223.85555555555553,
+     "names": [
+      "Acrobot-v1_a2c_final_s100",
+      "Acrobot-v1_a2c_final_s101",
+      "Acrobot-v1_a2c_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.7,
+     "lr": 0.001,
+     "objective": -392.5555555555556,
+     "names": [
+      "Acrobot-v1_a2c_final_c2_s100",
+      "Acrobot-v1_a2c_final_c2_s101",
+      "Acrobot-v1_a2c_final_c2_s102"
+     ]
+    }
+   ]
+  },
+  "ppo": {
+   "rank": 2,
+   "gamma": 0.99,
+   "lr": 0.001,
+   "runs": [
+    "Acrobot-v1_ppo_final_c2_s100",
+    "Acrobot-v1_ppo_final_c2_s101",
+    "Acrobot-v1_ppo_final_c2_s102"
+   ],
+   "selected_run": "Acrobot-v1_ppo_final_c2_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.0001,
+     "objective": -475.9222222222222,
+     "names": [
+      "Acrobot-v1_ppo_final_s100",
+      "Acrobot-v1_ppo_final_s101",
+      "Acrobot-v1_ppo_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -86.62222222222222,
+     "names": [
+      "Acrobot-v1_ppo_final_c2_s100",
+      "Acrobot-v1_ppo_final_c2_s101",
+      "Acrobot-v1_ppo_final_c2_s102"
+     ]
+    }
+   ]
+  },
+  "sac": {
+   "rank": 1,
+   "gamma": 0.99,
+   "lr": 0.001,
+   "runs": [
+    "Acrobot-v1_sac_final_s100",
+    "Acrobot-v1_sac_final_s101",
+    "Acrobot-v1_sac_final_s102"
+   ],
+   "selected_run": "Acrobot-v1_sac_final_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -84.63333333333334,
+     "names": [
+      "Acrobot-v1_sac_final_s100",
+      "Acrobot-v1_sac_final_s101",
+      "Acrobot-v1_sac_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.7,
+     "lr": 0.001,
+     "objective": -484.26666666666665,
+     "names": [
+      "Acrobot-v1_sac_final_c2_s100",
+      "Acrobot-v1_sac_final_c2_s101",
+      "Acrobot-v1_sac_final_c2_s102"
+     ]
+    }
+   ]
+  }
+ },
+ "MountainCar-v0": {
+  "a2c": {
+   "rank": 1,
+   "gamma": 0.99,
+   "lr": 0.001,
+   "runs": [
+    "MountainCar-v0_a2c_final_s100",
+    "MountainCar-v0_a2c_final_s101",
+    "MountainCar-v0_a2c_final_s102"
+   ],
+   "selected_run": "MountainCar-v0_a2c_final_s100",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -109.33333333333333,
+     "names": [
+      "MountainCar-v0_a2c_final_s100",
+      "MountainCar-v0_a2c_final_s101",
+      "MountainCar-v0_a2c_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.7,
+     "lr": 0.0001,
+     "objective": -138.82222222222222,
+     "names": [
+      "MountainCar-v0_a2c_final_c2_s100",
+      "MountainCar-v0_a2c_final_c2_s101",
+      "MountainCar-v0_a2c_final_c2_s102"
+     ]
+    }
+   ]
+  },
+  "ppo": {
+   "rank": 1,
+   "gamma": 0.99,
+   "lr": 0.001,
+   "runs": [
+    "MountainCar-v0_ppo_final_s100",
+    "MountainCar-v0_ppo_final_s101",
+    "MountainCar-v0_ppo_final_s102"
+   ],
+   "selected_run": "MountainCar-v0_ppo_final_s101",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -111.89999999999999,
+     "names": [
+      "MountainCar-v0_ppo_final_s100",
+      "MountainCar-v0_ppo_final_s101",
+      "MountainCar-v0_ppo_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.99,
+     "lr": 0.0001,
+     "objective": -123.94444444444444,
+     "names": [
+      "MountainCar-v0_ppo_final_c2_s100",
+      "MountainCar-v0_ppo_final_c2_s101",
+      "MountainCar-v0_ppo_final_c2_s102"
+     ]
+    }
+   ]
+  },
+  "sac": {
+   "rank": 1,
+   "gamma": 0.99,
+   "lr": 0.001,
+   "runs": [
+    "MountainCar-v0_sac_final_s100",
+    "MountainCar-v0_sac_final_s101",
+    "MountainCar-v0_sac_final_s102"
+   ],
+   "selected_run": "MountainCar-v0_sac_final_s101",
+   "candidates": [
+    {
+     "rank": 1,
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -104.30000000000001,
+     "names": [
+      "MountainCar-v0_sac_final_s100",
+      "MountainCar-v0_sac_final_s101",
+      "MountainCar-v0_sac_final_s102"
+     ]
+    },
+    {
+     "rank": 2,
+     "gamma": 0.9,
+     "lr": 1e-05,
+     "objective": -123.57777777777778,
+     "names": [
+      "MountainCar-v0_sac_final_c2_s100",
+      "MountainCar-v0_sac_final_c2_s101",
+      "MountainCar-v0_sac_final_c2_s102"
+     ]
+    }
+   ]
+  }
+ }
+}

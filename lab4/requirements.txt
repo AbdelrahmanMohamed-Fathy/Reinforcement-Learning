@@ -1,0 +1,7 @@
+# pip alternative to `uv sync`
+torch>=2.5
+gymnasium[classic-control]>=1.1
+moviepy>=2.0          # needed by gymnasium.wrappers.RecordVideo
+numpy>=1.26
+matplotlib>=3.8
+wandb>=0.19

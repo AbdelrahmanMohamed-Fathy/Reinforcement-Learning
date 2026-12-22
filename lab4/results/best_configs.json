@@ -1,0 +1,215 @@
+{
+ "Acrobot-v1": {
+  "a2c": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": -84.7,
+   "auc": -162.06875,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -84.7,
+     "auc": -162.06875,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.7,
+     "lr": 0.001,
+     "objective": -304.2,
+     "auc": -395.2,
+     "seeds": 2
+    }
+   ]
+  },
+  "ppo": {
+   "gamma": 0.99,
+   "lr": 0.0001,
+   "objective": -85.7,
+   "auc": -328.65166666666664,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.0001,
+     "objective": -85.7,
+     "auc": -328.65166666666664,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -94.2,
+     "auc": -120.92499999999998,
+     "seeds": 2
+    }
+   ]
+  },
+  "sac": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": -85.1,
+   "auc": -238.24166666666667,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -85.1,
+     "auc": -238.24166666666667,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.7,
+     "lr": 0.001,
+     "objective": -396.0,
+     "auc": -448.0,
+     "seeds": 2
+    }
+   ]
+  }
+ },
+ "CartPole-v1": {
+  "a2c": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": 500.0,
+   "auc": 479.50875,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": 500.0,
+     "auc": 479.50875,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.99,
+     "lr": 1e-05,
+     "objective": 500.0,
+     "auc": 303.25,
+     "seeds": 2
+    }
+   ]
+  },
+  "ppo": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": 500.0,
+   "auc": 482.45500000000004,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": 500.0,
+     "auc": 482.45500000000004,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.7,
+     "lr": 1e-05,
+     "objective": 500.0,
+     "auc": 439.1716666666667,
+     "seeds": 2
+    }
+   ]
+  },
+  "sac": {
+   "gamma": 0.5,
+   "lr": 1e-05,
+   "objective": 500.0,
+   "auc": 325.57500000000005,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.5,
+     "lr": 1e-05,
+     "objective": 500.0,
+     "auc": 325.57500000000005,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": 413.7,
+     "auc": 342.17499999999995,
+     "seeds": 2
+    }
+   ]
+  }
+ },
+ "MountainCar-v0": {
+  "a2c": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": -110.3,
+   "auc": -122.35999999999999,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -110.3,
+     "auc": -122.35999999999999,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.7,
+     "lr": 0.0001,
+     "objective": -125.4,
+     "auc": -147.91125,
+     "seeds": 2
+    }
+   ]
+  },
+  "ppo": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": -102.3,
+   "auc": -118.97,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -102.3,
+     "auc": -118.97,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.99,
+     "lr": 0.0001,
+     "objective": -123.9,
+     "auc": -162.64166666666665,
+     "seeds": 2
+    }
+   ]
+  },
+  "sac": {
+   "gamma": 0.99,
+   "lr": 0.001,
+   "objective": -105.2,
+   "auc": -112.0,
+   "seeds": 2,
+   "top": [
+    {
+     "gamma": 0.99,
+     "lr": 0.001,
+     "objective": -105.2,
+     "auc": -112.0,
+     "seeds": 2
+    },
+    {
+     "gamma": 0.9,
+     "lr": 1e-05,
+     "objective": -122.9,
+     "auc": -146.61666666666665,
+     "seeds": 2
+    }
+   ]
+  }
+ }
+}

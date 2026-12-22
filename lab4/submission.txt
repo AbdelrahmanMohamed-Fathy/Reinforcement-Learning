@@ -1,0 +1,18 @@
+CMPS458 Reinforcement Learning - Fall 2026
+Assignment 4: Actor-Critic models (A2C / PPO / SAC) + hyper-parameter tuning, tracked with Weights & Biases
+
+Team
+  1. Abdelrahman Sakr        - ID: <STUDENT_ID>
+  2. <TEAM MEMBER NAME>      - ID: <STUDENT_ID>
+  3. <TEAM MEMBER NAME>      - ID: <STUDENT_ID>
+
+GitHub repository: <https://github.com/<USER>/Reinforcement-Learning-Labs>
+Assignment folder:  lab4_submission/  (full working folder with all raw runs: lab4/)
+  - Code ............ lab4_submission/run.py (Gymnasium run script + grid search), lab4_submission/ac_lab/ (A2C, PPO, SAC models)
+  - Report .......... lab4_submission/REPORT.md
+  - Videos .......... lab4_submission/videos/ (RecordVideo, one per environment x model)
+  - Charts .......... W&B project: <https://wandb.ai/<ENTITY>/cmps458-a4-actor-critic>
+                      (same figures also in lab4_submission/figures/)
+  - Checkpoints ..... lab4_submission/checkpoints/ (selected agent per environment x model)
+  - W&B runs ........ lab4_submission/wandb_runs.zip (unpack with export_wandb_runs.py, then wandb sync)
+  - How to run ...... lab4_submission/README.md
